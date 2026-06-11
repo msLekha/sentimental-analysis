@@ -1,7 +1,3 @@
-# ==========================================
-# ADVANCED SENTIMENT ANALYSIS PROJECT
-# ==========================================
-
 # Import required libraries
 from textblob import TextBlob
 import nltk
@@ -39,13 +35,13 @@ def analyze_sentiment(text):
     subjectivity = blob.sentiment.subjectivity
 
     if polarity > 0:
-        sentiment = "Positive 😊"
+        sentiment = "Positive"
 
     elif polarity < 0:
-        sentiment = "Negative 😔"
+        sentiment = "Negative"
 
     else:
-        sentiment = "Neutral 😐"
+        sentiment = "Neutral"
 
     return sentiment, polarity, subjectivity
 
